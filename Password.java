@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class Password{
+    public static void main(String[] args){
+        Scanner scanner= new Scanner(System.in);
+        System.out.print("Welcome to Your Password Encrypter!");
+        System.out.print("Please Enter your email in this format (firstname.lastname@gmail.com)");
+        String email= scanner.nextLine();
+        Int period= email.indexOf(".");
+        Int at= email.indexOf("@");
+        String firstname= email.substring(0,period);
+        
+    
+     //
+
+
+
+    
+        
+
+
+
+    
+    }
+}
