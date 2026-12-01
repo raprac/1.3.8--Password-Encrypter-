@@ -8,7 +8,9 @@ public class Password{
         Int period= email.indexOf(".");
         Int at= email.indexOf("@");
         String firstname= email.substring(0,period);
-        
+        String lastname= email.substring(period +1, at);
+        Password1 = lastname + "_" + firstname;
+        System.out.prin=(Password1);
     
      //
 
